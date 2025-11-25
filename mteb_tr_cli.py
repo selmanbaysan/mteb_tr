@@ -47,7 +47,7 @@ def main():
     )
     
     parser.add_argument(
-        "--model_name",
+        "model_name",
         help="Name or path of the model to evaluate (e.g., 'sentence-transformers/LaBSE' or path to local model)"
     )
     
