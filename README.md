@@ -598,6 +598,23 @@ evaluation.run(model, ...)
 
 ## Citing
 
+If you use TR-MTEB in your work, please cite:
+
+```bibtex
+@inproceedings{baysan-gungor-2025-tr,
+  title = "{TR}-{MTEB}: A Comprehensive Benchmark and Embedding Model Suite for {T}urkish Sentence Representations",
+  author = "Baysan, Mehmet Selman and Gungor, Tunga",
+  booktitle = "Findings of the Association for Computational Linguistics: EMNLP 2025",
+  month = nov,
+  year = "2025",
+  address = "Suzhou, China",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2025.findings-emnlp.471/",
+  doi = "10.18653/v1/2025.findings-emnlp.471",
+  pages = "8867--8887"
+}
+```
+
 MTEB was introduced in "[MTEB: Massive Text Embedding Benchmark](https://arxiv.org/abs/2210.07316)", feel free to cite:
 
 ```bibtex
